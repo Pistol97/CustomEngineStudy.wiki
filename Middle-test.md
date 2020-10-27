@@ -1,3 +1,5 @@
+![UML](https://i.imgur.com/YJUKu5A.png)
+
 ## Timer 추가
 
 프로그램을 실행하는 순간부터의 실행시간을 기록 및 활용하는 객체
